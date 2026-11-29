@@ -1033,7 +1033,7 @@
           <thead><tr><th>Goal</th><th>Target and deadline</th><th>Progress</th><th>Status</th></tr></thead>
           <tbody>
             <tr><td>1A. Interview problem-solving</td><td>85 LeetCode problems and 3 timed mock interviews by Dec 15, 2026</td><td>Fewer than 40 solved, no mocks yet</td><td><span class="pill pill-behind">Behind</span></td></tr>
-            <tr><td>1B. Production bug fixing (FGF)</td><td>20 bugs resolved with root-cause notes by Mar 31, 2027</td><td>About 14 resolved at mid-point, with more since</td><td><span class="pill pill-on">On track</span></td></tr>
+            <tr><td>1B. Production bug fixing (FGF)</td><td>20 bugs resolved with root-cause notes by Mar 31, 2027</td><td>At least 15 resolved, including a critical data-loss bug</td><td><span class="pill pill-on">On track</span></td></tr>
             <tr><td>2A. Data quality (GTA Rental Pulse)</td><td>Data-quality layer validated against 2 outside sources by Feb 28, 2027</td><td>Planned to start in January 2027</td><td><span class="pill pill-later">Not started</span></td></tr>
             <tr><td>2B. Application documentation (FGF)</td><td>Document 10 in-house applications by Mar 15, 2027 (3 by Dec 15)</td><td>2 documented, a third in progress</td><td><span class="pill pill-on">On track</span></td></tr>
             <tr><td>3A. Ownership (FGF)</td><td>Own 3 applications and track 15 issues to confirmed resolution by Mar 31, 2027</td><td>Primary contact for the NCR form users; issue log kept with my supervisor</td><td><span class="pill pill-on">In progress</span></td></tr>
@@ -1071,10 +1071,30 @@
       <div class="section-line"></div>
     </div>
     <p class="section-kicker reveal delay-1">Co-op: FGF Brands, Aug 2026 to Apr 2027</p>
-    <p class="section-intro reveal">I am an Infrastructure Application Support Developer co-op at FGF Brands, maintaining in-house supply chain and manufacturing applications built on ASP.NET, C# and Microsoft SQL Server. The work below is described in general terms, without internal data, code or system details. Results are as of November 2026: about 14 bugs resolved, 2 applications documented, and about 10 requests delivered for 3 business teams.</p>
+    <p class="section-intro reveal">I am an Infrastructure Application Support Developer co-op at FGF Brands, maintaining in-house supply chain and manufacturing applications built on ASP.NET, C# and Microsoft SQL Server. The work below is described in general terms, without internal data, code or system details. Results are as of November 2026: at least 15 bugs resolved, including one critical data-loss bug, 2 applications documented, about 10 requests delivered for 3 business teams, and a prototype under way to replace a legacy application.</p>
 
     <div class="projects-grid">
       <div class="project-card reveal">
+        <div>
+          <div class="project-top"><div class="project-name">Critical bug: copying an entry deleted the original</div></div>
+          <p class="project-desc">In our in-house forms app, users can create a copy of an older entry to save time. I found that making a copy was deleting the original entry, so users were losing records without knowing it. Because this meant data loss, I treated it as the top priority and worked on the fix so a copy no longer changes the record it comes from. It was the most serious bug I have handled, and it taught me to test what a feature does to existing data, not only whether the new result looks right.</p>
+          <div class="project-tech"><span class="tech-badge">ASP.NET</span><span class="tech-badge">SQL Server</span><span class="tech-badge">Debugging</span></div>
+          <p class="comp-line"><span>Competencies:</span> Problem Analysis; Professionalism</p>
+          <p class="why-line">Why: I traced a hidden data-loss problem and treated its impact on users as the priority.</p>
+        </div>
+      </div>
+
+      <div class="project-card reveal delay-1">
+        <div>
+          <div class="project-top"><div class="project-name">Prototype to replace a legacy application</div></div>
+          <p class="project-desc">I have started building a new application that will replace one of FGF's legacy applications. I am building the prototype from the business requirements, so the first step was understanding what the current system does and what users need from its replacement. This is my first chance to design an application from the start instead of fixing an existing one. It connects to the feedback I got from my supervisor to bring ideas for modernizing legacy apps. This work is in progress.</p>
+          <div class="project-tech"><span class="tech-badge">Requirements</span><span class="tech-badge">Prototyping</span><span class="tech-badge">Modernization</span></div>
+          <p class="comp-line"><span>Competencies:</span> Design; Economics and Project Management</p>
+          <p class="why-line">Why: I am designing a replacement from business requirements, weighing what to keep from a system the business relies on.</p>
+        </div>
+      </div>
+
+      <div class="project-card reveal delay-2">
         <div>
           <div class="project-top"><div class="project-name">One-click product image reuse</div></div>
           <p class="project-desc">Our R&amp;D team had to upload the same product images again every time they added a new item that shared images with an older one. I planned the feature with my supervisor, learned C# and .NET from scratch to build it, and added one button that copies images from an older item. It saves the team about 30% of their time when adding new items. It was my first real feature, and it taught me to understand how a team actually works before writing code.</p>
