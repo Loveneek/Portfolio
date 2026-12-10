@@ -917,7 +917,7 @@
           <li>Maintaining and enhancing in-house supply chain and manufacturing applications from a portfolio of 50+ systems, built on ASP.NET (Web Forms/MVC), C#, and Microsoft SQL Server, with Azure Blob Storage and Power Automate integrations.</li>
           <li>Built a one-click feature that lets the R&amp;D team reuse product images from older SKUs instead of re-uploading them, cutting the time to add new items to the website by about 30%.</li>
           <li>Found and fixed a critical data-loss bug where copying an existing entry deleted the original record; the fix is live across about 100 production forms.</li>
-          <li>Helped launch a Non-Conformance Report (NCR) form to production; traced intermittent email failures to a SQL parameter size limit, fixed it, and documented the cause for business users.</li>
+          <li>Helped launch a quality reporting form to production; traced intermittent email failures to a SQL parameter size limit, fixed it, and documented the cause for business users.</li>
           <li>Resolved 15+ production bugs and work directly with business users across operations and R&amp;D to gather requirements, confirm fixes, and document applications.</li>
           <li>Building a prototype, from business requirements, of a new application to replace a legacy system.</li>
         </ul>
@@ -1040,7 +1040,7 @@
             <tr><td>1B. Production bug fixing (FGF)</td><td>20 bugs resolved with root-cause notes by Mar 31, 2027</td><td>At least 15 resolved, including a critical data-loss bug</td><td><span class="pill pill-on">On track</span></td></tr>
             <tr><td>2A. Data quality (GTA Rental Pulse)</td><td>Data-quality layer validated against 2 outside sources by Feb 28, 2027</td><td>Planned to start in January 2027</td><td><span class="pill pill-later">Not started</span></td></tr>
             <tr><td>2B. Application documentation (FGF)</td><td>Document 10 in-house applications by Mar 15, 2027 (3 by Dec 15)</td><td>2 documented, a third in progress</td><td><span class="pill pill-on">On track</span></td></tr>
-            <tr><td>3A. Ownership (FGF)</td><td>Own 3 applications and track 15 issues to confirmed resolution by Mar 31, 2027</td><td>Primary contact for the NCR form users; issue log kept with my supervisor</td><td><span class="pill pill-on">In progress</span></td></tr>
+            <tr><td>3A. Ownership (FGF)</td><td>Own 3 applications and track 15 issues to confirmed resolution by Mar 31, 2027</td><td>Primary contact for the users of a quality reporting form; issue log kept with my supervisor</td><td><span class="pill pill-on">In progress</span></td></tr>
             <tr><td>3B. Cross-team requests (FGF)</td><td>4 requests with 3 business teams by Mar 31, 2027</td><td>About 10 requests across 3 teams</td><td><span class="pill pill-done">Exceeded</span></td></tr>
           </tbody>
         </table>
@@ -1081,7 +1081,7 @@
       <div class="project-card reveal">
         <div>
           <div class="project-top"><div class="project-name">Critical bug: copying an entry deleted the original</div></div>
-          <p class="project-desc">In our in-house forms app, users can create a copy of an older entry to save time. I found that making a copy was deleting the original entry, so users were losing records without knowing it. Because this meant data loss, I treated it as the top priority. I fixed it so a copy no longer changes the record it comes from, and the fix is now live across about 100 forms in production. It was the most serious bug I have handled, and it taught me to test what a feature does to existing data, not only whether the new result looks right.</p>
+          <p class="project-desc">In one of our in-house applications, users can create a copy of an older entry to save time. I found that making a copy was deleting the original entry, so users were losing records without knowing it. Because this meant data loss, I treated it as the top priority. I fixed it so a copy no longer changes the record it comes from, and the fix is now live across about 100 forms in production. It was the most serious bug I have handled, and it taught me to test what a feature does to existing data, not only whether the new result looks right.</p>
           <div class="project-tech"><span class="tech-badge">ASP.NET</span><span class="tech-badge">SQL Server</span><span class="tech-badge">Debugging</span></div>
           <p class="comp-line"><span>Competencies:</span> Problem Analysis; Professionalism</p>
           <p class="why-line">Why: I traced a hidden data-loss problem and treated its impact on users as the priority.</p>
@@ -1111,7 +1111,7 @@
       <div class="project-card reveal delay-1">
         <div>
           <div class="project-top"><div class="project-name">Quality report form: launch and email fix</div></div>
-          <p class="project-desc">I worked for about six weeks on a Non-Conformance Report form in our in-house forms app, which went live in September 2026. After launch, some notification emails stopped sending at random. I traced the cause to a request that exceeded a SQL size limit, reduced it, and wrote the business user a plain explanation of the cause, the fix, and why it would not happen again. I have since resolved about 12 issues on this form. I learned that explaining a root cause builds as much trust as fixing it. Next time, I would test a new form with a large, realistic submission before launch, because the failure only appeared once real users sent more data than my tests did.</p>
+          <p class="project-desc">I worked for about six weeks on a quality reporting form in one of our in-house applications, which went live in September 2026. After launch, some notification emails stopped sending at random. I traced the cause to a request that exceeded a SQL size limit, reduced it, and wrote the business user a plain explanation of the cause, the fix, and why it would not happen again. I have since resolved about 12 issues on this form. I learned that explaining a root cause builds as much trust as fixing it. Next time, I would test a new form with a large, realistic submission before launch, because the failure only appeared once real users sent more data than my tests did.</p>
           <div class="project-tech"><span class="tech-badge">SQL Server</span><span class="tech-badge">ASP.NET</span><span class="tech-badge">Root-cause analysis</span></div>
           <p class="comp-line"><span>Competencies:</span> Problem Analysis; Communication Skills</p>
           <p class="why-line">Why: I found a non-obvious cause in production and explained it to a non-technical user.</p>
