@@ -628,6 +628,7 @@
     .portfolio-block { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 1.75rem; margin-bottom: 1.5rem; }
     .portfolio-block .sub-title { margin: 0 0 0.9rem; font-size: 1.2rem; }
     .portfolio-block > p { color: var(--muted); font-family: 'DM Mono', monospace; font-size: 0.86rem; line-height: 1.75; }
+    .portfolio-intro { font-style: italic; margin-bottom: 0.9rem; }
     .comp-line { margin-top: 0.9rem; font-family: 'DM Mono', monospace; font-size: 0.8rem; color: var(--accent2); }
     .comp-line span { color: var(--text); font-weight: 600; }
     .why-line { margin-top: 0.3rem; font-family: 'DM Mono', monospace; font-size: 0.78rem; color: var(--muted); }
@@ -741,8 +742,9 @@
   <canvas id="ambient-canvas"></canvas>
 
   <nav>
-    <div class="nav-logo">Loveneek Singh</div>
+    <a href="#hero" class="nav-logo" style="text-decoration:none">Loveneek Singh</a>
     <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
       <li><a href="#index">Index</a></li>
       <li><a href="#about">About Me</a></li>
       <li><a href="#career">Career</a></li>
@@ -791,6 +793,7 @@
       <div class="section-line"></div>
     </div>
     <p class="section-kicker reveal delay-1">Start here</p>
+    <p class="section-intro reveal"><strong style="color:var(--text)">Purpose:</strong> This ePortfolio shows co-op and internship employers how my four years in IT infrastructure and my software engineering studies come together, with evidence from my co-op, projects, and goals, and reflections on how I am growing as an engineer.</p>
     <div class="index-grid">
       <a class="index-card reveal delay-1" href="#about">
         <span>A</span>
@@ -893,6 +896,7 @@
         <div class="edu-degree">BEng, Software Engineering (Big Data)</div>
         <div class="edu-school">York University, Lassonde · North York, ON</div>
         <div class="edu-year">Sep 2023 – Apr 2028 (Expected) · Co-op stream</div>
+        <div class="edu-year" style="margin-top:0.5rem">Courses include Statistical Methods, Data Analysis, Database Systems, Big Data Systems, Machine Learning, and Data Science.</div>
       </div>
       <div class="edu-card reveal scale-in delay-2">
         <div class="edu-icon">🖥️</div>
@@ -1024,13 +1028,15 @@
 
     <div class="portfolio-block reveal">
       <h3 class="sub-title">Dreams and Goals</h3>
-      <p>I chose software engineering because I wanted to build the software layer on top of the networks I spent four years keeping running. My vision is to be the engineer who builds the layer most people never see, the infrastructure and software underneath a business, and makes it so dependable and so clearly explained that the people who rely on it can trust it completely. After my co-op ends in April 2027, I am aiming for a software engineering or data internship in summer 2027.</p>
+      <p class="portfolio-intro">Where I come from, why I chose my major, and where I want to go. I hoped to put my career direction into one clear statement.</p>
+      <p>Growing up in Dulwan, a village in rural Punjab, I wanted a life with more opportunities than I saw around me, and I was the first in my family to go to university. I chose software engineering because I wanted to build the software layer on top of the networks I spent four years keeping running. My vision is to be the engineer who builds the layer most people never see, the infrastructure and software underneath a business, and makes it so dependable and so clearly explained that the people who rely on it can trust it completely. After my co-op ends in April 2027, I am aiming for a software engineering or data internship in summer 2027.</p>
       <div class="artifact-reflection"><strong>Artifact: My Vision as an Engineer.</strong> Writing my vision (diagram in <a href="#about">About Me</a>) showed me that the work I care about most is where someone gets time back, like the R&amp;D team at FGF. The PEO Code of Ethics puts public welfare first, so I now ask who my work affects, not only whether it runs.</div>
       <p class="comp-line"><span>Competencies:</span> Impact on Society and the Environment; Ethics and Equity</p>
     </div>
 
     <div class="portfolio-block reveal">
       <h3 class="sub-title">Interests and Skills: SMART Goals and Progress</h3>
+      <p class="portfolio-intro">My six SMART goals and honest progress on each. I hoped to learn whether I can turn my strengths into measurable habits.</p>
       <p>I set six SMART goals in October 2026, two for each of three competencies. Four are workplace goals reviewed with my supervisor in our weekly meetings. Progress is as of my mid-point review in November 2026.</p>
       <div class="table-wrap">
         <table class="goal-table">
@@ -1051,6 +1057,7 @@
 
     <div class="portfolio-block reveal">
       <h3 class="sub-title">Values and Personality</h3>
+      <p class="portfolio-intro">My values and EQ results, and what they mean for how I work. I hoped to find the blind spots that affect my teamwork.</p>
       <p>My top values are responsibility, growth and family. They show up in how I work: I own a problem until the user confirms it is fixed, I learn new tools from scratch, and I keep my father's advice in mind.</p>
       <div class="artifact-reflection"><strong>Artifact: EQ self-assessment.</strong> I scored 92 out of 110 on the Greater Good empathy quiz, but below average at reading facial expressions. That gap made sense once I thought about it: most of my IT support work was by phone and ticket, so I learned to read people from their words, not their faces. My lowest self-rating was influence, since my supervisor asked me to bring ideas for modernizing legacy apps and I had not pitched one. My development goal is to present a one-page modernization proposal to my supervisor and one business user by January 31, 2027, and to ask people directly how a change affects them instead of assuming.</div>
       <p class="comp-line"><span>Competencies:</span> Communication Skills; Individual and Teamwork</p>
@@ -1058,6 +1065,7 @@
 
     <div class="portfolio-block reveal">
       <h3 class="sub-title">Building Credentials</h3>
+      <p class="portfolio-intro">The evidence I have built so far at school and work. I hoped to see which competencies still have gaps.</p>
       <ul class="cred-list">
         <li>Co-op work at FGF Brands, with results, in the <a href="#work">Work Portfolio</a></li>
         <li>Four tagged projects, from AI apps to data pipelines, in <a href="#projects">Course Projects</a></li>
@@ -1221,7 +1229,7 @@
   </section>
 
   <footer>
-    Loveneek Singh | singhloveneek8@gmail.com | Last updated November 29, 2026 
+    Loveneek Singh | singhloveneek8@gmail.com | Last updated December 10, 2026 
   </footer>
 
   <script>
